@@ -1,0 +1,97 @@
+/* Navigation */
+
+.nav-item:hover {
+    color: black;
+    transform: scale(1.1);
+    font-weight: bold;
+}
+.navbar-brand:hover {
+    color: #000;
+    border-radius: 25px;
+    transform: scale(1.1);
+    font-weight: bold;
+}
+
+.navbar-brand {
+    font-size: 20px;
+}
+
+.nav-item {
+    font-size: 18px;
+
+}
+
+.col-2:hover {
+    transform: scale(1.05);
+
+}
+
+.bg-yellow-500 {
+    color: #000;
+    background-color: #ffc107 !important;
+}
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 100% !important;
+}
+
+main {
+    min-height: 100vh !important;
+}
+
+
+.btn-primary {
+    background-color: #ffc107 !important;
+    border-color: #ffc107 !important;
+    color: #000 !important;
+}
+
+.btn-primary:hover {
+    background-color: #e0a800 !important;
+    border-color: #e0a800 !important;
+}
+
+
+
+.container,
+.container-fluid,
+.container-lg,
+.container-md,
+.container-sm,
+.container-xl,
+.container-xxl {
+    padding: 0 !important;
+}
+
+
+body {
+    font-family: 'Roboto', sans-serif !important;
+}
+
+.page-link {
+    color: black;
+    background: white;
+    transition: background-color .3s !important;
+}
+
+.page-item.active .page-link {
+    background-color: #ffc107;
+    color: black;
+    border-top-color: black;
+    border-bottom: black;
+    border-left-color: black;
+    border-right-color: black;
+}
+
+.page-link:hover  {
+    background-color: #ffa710;
+    color: black;
+    border-color: black;
+}
+
+.pagination {
+    border-color: #ffc107;
+    border-radius: 20px;
+}

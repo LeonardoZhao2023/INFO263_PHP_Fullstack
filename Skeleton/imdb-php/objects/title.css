@@ -1,0 +1,244 @@
+.card-title{
+    font-family: 'Sigmar One', cursive, sans-serif !important;
+    font-size: 27px !important;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.card-body {
+    font-family: 'Sigmar One', cursive, sans-serif !important;
+    font-size:20px !important;
+    font-weight: lighter;
+
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    padding-bottom: 50px;
+}
+
+.card-wrapper {
+    flex: 0 1 150px;
+    box-sizing: border-box;
+}
+
+.card-link {
+    text-decoration: None;
+}
+
+
+
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    color: #ffc107;
+}
+
+
+.container-fluid {
+    height: 100%;
+    padding-top: 0;
+}
+
+.navbar {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.container-fluid {
+    margin-top: 0;
+    padding-top: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    height: 100%;
+}
+
+.pagination {
+    margin-top: 10px;
+}
+
+.custom-font {
+    font-family: 'Roboto', sans-serif !important;
+    color: black;
+
+}
+
+.custom {
+    border: 10px solid #ffc107;
+    border-radius: 5px;
+    background-color: lightgrey;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+
+.copyright {
+    padding-top: 12px;
+    text-align: center;
+    background-color: #ffc107;
+    font-weight: bold;
+    color: black;
+
+}
+
+.carousel-item img {
+    margin-outside: 20px;
+}
+
+.carousel-item {
+    padding:15px;
+}
+
+.carousel-item img {
+    width: auto;
+    max-width: 80%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    align-content: center;
+    margin: 0 auto;
+
+}
+
+.search {
+    padding: 15px;
+}
+
+.form-control {
+    border-radius: 5px;
+}
+
+.known-for li {
+    margin-bottom: 0.5rem;
+}
+
+.registration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+    flex-direction: column;
+}
+
+.alert-success {
+    color: green;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 20px;
+    text-decoration: None;
+}
+
+
+.error-list {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    align-items: center;
+    list-style-type: None;
+    margin-top: 20px;
+
+}
+
+.comments {
+    border: 10px solid #ffc107;
+    background-color: lightgrey;
+    color: black;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.comments h3 {
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+.comment-box {
+    margin: 0 auto;
+    width: 80%;
+
+}
+
+.post-comment {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+.comment-card {
+    background-color: white;
+    margin-bottom: 1rem;
+    font-family: 'Roboto', sans-serif !important;
+
+}
+
+.comment-card .card-title {
+    font-weight: bold;
+    color: black;
+    font-family: 'Roboto', sans-serif !important;
+
+}
+
+.comment-card .card-subtitle {
+    font-style: italic;
+    font-size: 0.9rem;
+    font-family: 'Roboto', sans-serif !important;
+
+}
+
+.comment-card .card-text {
+    font-size: 1rem;
+    line-height: 1.4;
+    font-family: 'Roboto', sans-serif !important;
+
+}
+
+.profile-info {
+    border: 10px solid #ffc107;
+    background-color: lightgrey;
+    margin-top: 20px;
+    text-align: center;
+    color: black;
+    padding-top: 10px;
+    font-size: 25px;
+    font-family: 'Roboto', sans-serif !important;
+}
+
+
+.profile-comment {
+    border: 10px solid #ffc107;
+    background-color: lightgrey;
+}
+
+.comment-item {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.profile-box {
+    margin-bottom: 20px;
+    min-height: 80vh;
+}
